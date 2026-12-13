@@ -61,6 +61,10 @@ See the submodule `ph-oton-bootstrap3-demo` for a working example project with B
 
 ## News and noteworthy
 
+v10.2.4 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `CPhotonBootstrap3Version` in `ph-oton-bootstrap3` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-oton-bootstrap3-version.properties`
+
 v10.2.3 - 2026-11-14
 * Added the new BOM artifact `ph-oton-bootstrap3-bom` that contains only the ph-oton-bootstrap3 artifacts.
   It should be used instead of `ph-oton-bootstrap3-parent-pom` for importing.
